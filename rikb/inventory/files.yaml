@@ -1,0 +1,12 @@
+revision: 064f6399a530781e3b4a18d0c3c835a4d5142abc
+total: 3
+root_landmarks:
+  - README.md
+file_groups:
+  - extension: .pdf
+    count: 1
+    kind: PDF
+  - extension: .md
+    count: 1
+    kind: Markdown
+reproduce: git ls-tree -r --name-only <revision>
